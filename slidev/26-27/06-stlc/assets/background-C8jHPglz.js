@@ -1,0 +1,1 @@
+import{B as e,E as r,P as c}from"./modules/vue-DLazJmZV.js";import{K as i}from"./index-CDxCNc2R.js";function u(){const t=c({});function s(a){const n=e(i().$page);r(()=>{t[n]=e(a)})}return{store:t,publish:s}}const o=u(),l=o.store;function g(t){o.publish(t)}export{l as s,g as u};
