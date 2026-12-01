@@ -1,0 +1,3 @@
+jsCoq 0.17.1 (https://github.com/jscoq/jscoq), AGPL-3.0-or-later.
+Coq 8.17 (https://coq.inria.fr), LGPL-2.1-only.
+ocaml-wasm and @ocaml-wasm/* (https://github.com/corwin-of-amber/ocaml-wasm), see their LICENSE files.
