@@ -1,1 +1,0 @@
-import{o as t,e as o,g as e,i as l}from"./modules/vue-DLazJmZV.js";import{K as a}from"./index-Biz56GrA.js";const c={class:"h-full"},n={class:"slidev-layout default"},r={class:"content px-[96px] py-[80px] w-full h-full"},u={__name:"default",setup(_){return a(),(s,d)=>(t(),o("div",c,[e("div",n,[e("div",r,[l(s.$slots,"default")])])]))}};export{u as _};
